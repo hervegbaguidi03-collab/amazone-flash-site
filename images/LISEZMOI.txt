@@ -1,0 +1,4 @@
+Deposez ici les images du client (le site fonctionne meme sans elles) :
+- affiche.jpg  : l'affiche du client (affichee dans le haut de page)
+- photo-1.jpg, photo-2.jpg, photo-3.jpg : vraies photos (livreurs, moto, colis) -> la galerie apparait toute seule
+Conseil : images de moins de 300 Ko chacune (JPG compresse).

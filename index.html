@@ -5,37 +5,44 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AMAZONE FLASH – Livraison rapide à Cotonou, Calavi et Godomey</title>
 <meta name="description" content="AMAZONE FLASH : livraison sûre, rapide et efficace à Cotonou, Calavi, Godomey et environs. Livraison de colis, achat pour vous, course express, paiement de facture. Dès 500 F CFA.">
+<link rel="canonical" href="https://amazoneflash.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://amazoneflash.com/">
 <meta property="og:title" content="AMAZONE FLASH – Livraison rapide à Cotonou">
 <meta property="og:description" content="Livraison sûre, rapide et efficace. Commandez votre livreur sur WhatsApp. Dès 500 F CFA.">
-<meta property="og:type" content="website">
-<meta name="theme-color" content="#0B3D91">
+<meta name="theme-color" content="#0B3F8F">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"LocalBusiness","name":"AMAZONE FLASH","description":"Service de livraison de colis, achats et courses à Cotonou, Calavi et Godomey.","url":"https://VOTRE-DOMAINE","telephone":["+2290197951388","+2290128492513"],"priceRange":"À partir de 500 F CFA","address":{"@type":"PostalAddress","addressLocality":"Cotonou","addressCountry":"BJ"},"areaServed":["Cotonou","Abomey-Calavi","Godomey"],"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"10:00","closes":"22:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Monday","opens":"12:00","closes":"22:00"}]}
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"AMAZONE FLASH","description":"Service de livraison de colis, achats pour vous, courses express et paiement de factures à Cotonou, Calavi et Godomey.","url":"https://amazoneflash.com/","telephone":["+2290197951388","+2290128492513"],"priceRange":"À partir de 500 F CFA","address":{"@type":"PostalAddress","addressLocality":"Cotonou","addressCountry":"BJ"},"areaServed":["Cotonou","Abomey-Calavi","Godomey"],"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"10:00","closes":"22:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Monday","opens":"12:00","closes":"22:00"}],"hasOfferCatalog":{"@type":"OfferCatalog","name":"Services","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Livraison rapide"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Achat pour vous"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Course express"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Paiement de facture"}}]}}
 </script>
 </head>
 <body>
 <header class="top">
-  <a class="logo" href="#accueil">AMAZONE <span>FLASH</span></a>
-  <nav>
-    <a href="#services">Services</a>
-    <a href="#tarifs">Tarifs</a>
-    <a href="#commander">Commander</a>
-    <a href="#contact">Contact</a>
-  </nav>
+  <a class="logo" href="#accueil" aria-label="AMAZONE FLASH, accueil">
+    <svg viewBox="0 0 32 32" width="34" height="34" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#fff"/><path d="M18 4 8 18h7l-2 10 11-15h-7z" fill="#F2AE03"/></svg>
+    <span>AMAZONE <em>FLASH</em></span>
+  </a>
   <a class="btn btn-yellow small" href="#commander">Commander</a>
+  <nav aria-label="Navigation">
+    <a href="#services">Services</a><a href="#pourquoi">Pourquoi nous</a><a href="#tarifs">Tarifs</a><a href="#commander">Commander</a><a href="#faq">Questions</a><a href="#contact">Contact</a>
+  </nav>
 </header>
 
 <main>
 <section id="accueil" class="hero">
-  <div class="wrap">
-    <h1>Vos livraisons,<br><span>nos priorités.</span></h1>
-    <p>Livraison sûre, rapide et efficace partout à Cotonou, Calavi, Godomey et environs.</p>
-    <div class="badge">Tarif à partir de <strong>500 F CFA</strong></div>
-    <div class="cta">
-      <a class="btn btn-yellow" href="https://wa.me/2290128492513?text=Bonjour%20AMAZONE%20FLASH%2C%20je%20souhaite%20une%20livraison." target="_blank" rel="noopener">Commander sur WhatsApp</a>
-      <a class="btn btn-light" href="tel:+2290197951388">Appeler 01 97 95 13 88</a>
+  <div class="wrap hero-grid">
+    <div>
+      <h1>Vos livraisons,<br><span>nos priorités.</span></h1>
+      <p>Livraison sûre, rapide et efficace partout à Cotonou, Calavi, Godomey et environs.</p>
+      <div class="price" aria-label="Tarif à partir de 500 francs CFA"><small>Tarif<br>à partir de</small><strong>500 F</strong></div>
+      <div class="cta">
+        <a class="btn btn-yellow" href="https://wa.me/2290128492513?text=Bonjour%20AMAZONE%20FLASH%2C%20je%20souhaite%20une%20livraison." target="_blank" rel="noopener">Commander sur WhatsApp</a>
+        <a class="btn btn-light" href="tel:+2290197951388">Appeler 01 97 95 13 88</a>
+      </div>
+      <p id="statut" class="statut" aria-live="polite"></p>
     </div>
+    <img class="affiche" src="images/affiche.jpg" alt="Affiche AMAZONE FLASH : livraison dès 500 F" onerror="this.remove()">
   </div>
 </section>
 
@@ -49,9 +56,30 @@
   </div>
 </section>
 
+<section id="pourquoi" class="alt">
+  <div class="wrap block">
+    <h2>Un service rapide, sûr et fiable</h2>
+    <div class="grid">
+      <article class="card flat"><div class="ico">⏱️</div><h3>Rapide</h3><p>Nous livrons vos colis dans les meilleurs délais.</p></article>
+      <article class="card flat"><div class="ico">🛡️</div><h3>Sécurisé</h3><p>Vos colis sont transportés avec le plus grand soin.</p></article>
+      <article class="card flat"><div class="ico">🤝</div><h3>Fiable</h3><p>Un service professionnel sur lequel vous pouvez compter.</p></article>
+      <article class="card flat"><div class="ico">💰</div><h3>Accessible</h3><p>Des tarifs compétitifs adaptés à tous vos besoins.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="galerie" class="wrap block" hidden>
+  <h2>En images</h2>
+  <div class="gal">
+    <img src="images/photo-1.jpg" alt="Livreur AMAZONE FLASH" loading="lazy" onload="document.getElementById('galerie').hidden=false" onerror="this.remove()">
+    <img src="images/photo-2.jpg" alt="Livraison AMAZONE FLASH" loading="lazy" onload="document.getElementById('galerie').hidden=false" onerror="this.remove()">
+    <img src="images/photo-3.jpg" alt="Colis AMAZONE FLASH" loading="lazy" onload="document.getElementById('galerie').hidden=false" onerror="this.remove()">
+  </div>
+</section>
+
 <section id="tarifs" class="alt">
   <div class="wrap block">
-    <h2>Tarifs</h2>
+    <h2>Tarifs et zones</h2>
     <p class="lead">Livraison à partir de <strong>500 F CFA</strong>. Envoyez-nous votre trajet sur WhatsApp et nous vous confirmons le prix avant le départ.</p>
     <h3>Zones desservies</h3>
     <ul class="zones"><li>Cotonou</li><li>Abomey-Calavi</li><li>Godomey</li><li>Et environs</li></ul>
@@ -64,12 +92,7 @@
   <form id="order">
     <label>Votre nom<input name="nom" required autocomplete="name"></label>
     <label>Service
-      <select name="service">
-        <option>Livraison rapide</option>
-        <option>Achat pour vous</option>
-        <option>Course express</option>
-        <option>Paiement de facture</option>
-      </select>
+      <select name="service"><option>Livraison rapide</option><option>Achat pour vous</option><option>Course express</option><option>Paiement de facture</option></select>
     </label>
     <label>Adresse de départ<input name="depart" required placeholder="Quartier, repère"></label>
     <label>Adresse d’arrivée<input name="arrivee" required placeholder="Quartier, repère"></label>
@@ -78,19 +101,27 @@
   </form>
 </section>
 
-<section id="contact" class="alt">
+<section id="faq" class="alt">
   <div class="wrap block">
-    <h2>Contact</h2>
-    <p><strong>Appel :</strong> <a href="tel:+2290197951388">01 97 95 13 88</a></p>
-    <p><strong>WhatsApp :</strong> <a href="https://wa.me/2290128492513" target="_blank" rel="noopener">01 28 49 25 13</a></p>
-    <p><strong>Horaires :</strong> tous les jours de 10h à 22h (le lundi dès 12h)</p>
-    <p><strong>Zone :</strong> Cotonou, Calavi, Godomey et environs</p>
+    <h2>Questions fréquentes</h2>
+    <details><summary>Où livrez-vous ?</summary><p>À Cotonou, Calavi, Godomey et environs.</p></details>
+    <details><summary>Combien coûte une livraison ?</summary><p>À partir de 500 F CFA. Envoyez-nous votre trajet sur WhatsApp et nous vous confirmons le prix.</p></details>
+    <details><summary>Comment commander ?</summary><p>Par WhatsApp au 01 28 49 25 13, par appel au 01 97 95 13 88, ou avec le formulaire de ce site.</p></details>
+    <details><summary>Quels sont vos horaires ?</summary><p>Tous les jours de 10h à 22h, le lundi à partir de 12h.</p></details>
+    <details><summary>Pouvez-vous acheter un produit pour moi ou payer une facture ?</summary><p>Oui : nous achetons et livrons vos produits, et nous payons vos factures en vous envoyant la preuve.</p></details>
   </div>
+</section>
+
+<section id="contact" class="wrap block">
+  <h2>Contact</h2>
+  <p><strong>Appel :</strong> <a href="tel:+2290197951388">01 97 95 13 88</a></p>
+  <p><strong>WhatsApp :</strong> <a href="https://wa.me/2290128492513" target="_blank" rel="noopener">01 28 49 25 13</a></p>
+  <p><strong>Horaires :</strong> tous les jours de 10h à 22h (le lundi dès 12h)</p>
+  <p><strong>Zone :</strong> Cotonou, Calavi, Godomey et environs</p>
 </section>
 </main>
 
-<footer>© <span id="y"></span> AMAZONE FLASH – Livraison sûre, rapide et efficace</footer>
-
+<footer>© <span id="y"></span> AMAZONE FLASH – Livraison sûre, rapide et efficace · Cotonou, Bénin</footer>
 <a class="wa" href="https://wa.me/2290128492513?text=Bonjour%20AMAZONE%20FLASH%2C%20je%20souhaite%20une%20livraison." target="_blank" rel="noopener" aria-label="Écrire sur WhatsApp">WhatsApp</a>
 <script src="script.js"></script>
 </body>
